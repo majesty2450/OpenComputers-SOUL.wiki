@@ -1,5 +1,5 @@
 # Welcome to the SOUL wiki!
-Simple Object (Oriented) Utility Library is a pure **Lua** library originally created for [Open Computers](http://oc.cil.li/index.php?/page/index.html) (a mod that adds computers to Minecraft). Forum post [here](http://oc.cil.li/index.php?/topic/773-soul/).
+Simple Object (Oriented) Utility Library is a pure **Lua** library originally created for [Open Computers](http://oc.cil.li/index.php?/page/index.html) (a mod that adds computers to Minecraft), forum post [here](http://oc.cil.li/index.php?/topic/773-soul/).
 
 ## Basics
 The library currently has two modules: **Class** and **Mixin**.
